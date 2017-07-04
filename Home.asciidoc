@@ -1,0 +1,11 @@
+# TileCraft
+In this tutorial set you are going to learn how to make a 2D version of a minecraft-type game.
+We will cover the following topics:
+
+* Introduction to pygame
+* Creating a tilemap and adding images to the tilemap
+* Explore lists and how they will be useful for us in this game
+* Implement events to allow the player to interact with the game
+* Create a basic inventory system to store materials, resources etc.
+* Implement some simple animations to add 'world details' to the map such as clouds, birds etc.
+* Create a simple crafting system to create objects in-game
